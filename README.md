@@ -7,7 +7,7 @@ Welcome to **Rune Pumpfun**, the ultimate decentralized exchange (DEX) built dir
 ## 📞 Contact Me
 
 For inquiries or support, feel free to reach out:
-### **Telegram**: [Abracadabra (@hunter0409)](https://t.me/hunter0409)
+### **Mail**: snowmandot0520@gmail.com
 
 ---
 
